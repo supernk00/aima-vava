@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffe8f1">
+<title>For Vava ♡</title>
+<style>
+:root{--pink:#ff7eae;--rose:#e84f8b;--ink:#57354b;--cream:#fff9fc;--lav:#eee7ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;background:linear-gradient(160deg,#fff7fb,#fff0f5 48%,#f4efff);overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0}.wrap{width:min(960px,92%);margin:auto}.hero{min-height:92vh;display:grid;place-items:center;text-align:center;position:relative;padding:70px 16px 55px;overflow:hidden}
+.glow{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55;pointer-events:none}.g1{width:240px;height:240px;background:#ffd5e6;top:8%;left:-90px}.g2{width:280px;height:280px;background:#ded5ff;bottom:4%;right:-120px}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.72rem;color:#b76a8d;font-weight:800}.hero h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(3.2rem,10vw,6.6rem);line-height:.98;margin:18px 0;color:#a83f70}.hero h1 span{display:block;color:#e879a5;font-style:italic}.hero p{font-size:1.08rem;max-width:540px;line-height:1.7;margin:20px auto;color:#805b70}.pill{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid #f7cadd;border-radius:99px;padding:11px 17px;color:#a83f70;box-shadow:0 8px 25px #e9a9c433}
+.btn{background:linear-gradient(135deg,#ff8db7,#e9679c);color:white;padding:14px 22px;border-radius:99px;box-shadow:0 9px 20px #e9679c44;font-weight:800;transition:.2s}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 25px #e9679c55}.btn.secondary{background:white;color:#b34f7a;border:1px solid #f4c5d8;box-shadow:none}
+section{padding:66px 0}.section-head{text-align:center;margin-bottom:28px}.section-head .eyebrow{margin-bottom:9px}.section-head h2{font:500 clamp(2rem,6vw,3rem) Georgia,serif;margin:0;color:#9d416d}.section-head p{color:#87677a;line-height:1.6}
+.panel{background:#ffffffc9;border:1px solid #f7dce8;border-radius:26px;padding:clamp(20px,4vw,34px);box-shadow:0 18px 55px #a94f7620;backdrop-filter:blur(8px)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.tile{background:#fff;border:1px solid #f6dce8;border-radius:22px;padding:22px;min-height:170px}.tile .emoji{font-size:2rem}.tile h3{margin:10px 0 7px;color:#a64a75}.tile p{color:#896d7d;line-height:1.55;margin:0}
+.gift{width:150px;height:130px;margin:20px auto 26px;position:relative;cursor:pointer;transition:.35s}.gift:hover{transform:translateY(-5px) rotate(-2deg)}.gift .lid{height:32px;background:#ed79a5;border-radius:9px;position:absolute;top:0;left:-8px;width:166px;z-index:2;transition:.5s}.gift .box{position:absolute;top:28px;width:150px;height:100px;background:#ff9cbd;border-radius:7px 7px 15px 15px}.gift:before{content:"";position:absolute;z-index:3;left:66px;top:0;width:18px;height:128px;background:#ffe7a7}.gift:after{content:"";position:absolute;z-index:3;left:49px;top:-15px;width:52px;height:28px;border:9px solid #ffe7a7;border-radius:50% 50% 0 50%;transform:rotate(20deg)}.gift.open .lid{transform:translateY(-38px) rotate(-10deg)}
+.hidden-note{display:none;background:#fff5fa;border-radius:18px;padding:20px;line-height:1.7;margin-top:12px;border:1px dashed #ef9cbd}.hidden-note.show{display:block;animation:pop .45s ease}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+.quiz-options{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}.choice{background:#fff;border:1px solid #f2c8da;color:#86516b;padding:13px;border-radius:15px;text-align:left}.choice:hover,.choice.selected{background:#fff0f6;border-color:#ed83ad}.result{min-height:30px;color:#a34470;font-weight:700}
+.hearts-game{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:18px 0}.heart{font-size:2rem;background:#fff0f6;border:1px solid #f6cddd;border-radius:16px;width:62px;height:62px;transition:.15s}.heart:active{transform:scale(.88)}
+.date-list{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.date-step{background:#fff;border-radius:18px;padding:18px;border:1px solid #f4d8e5}.date-step b{display:block;color:#b24d7b;margin:8px 0}.date-step p{font-size:.92rem;color:#886d7e;line-height:1.5;margin:0}
+.stars{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:22px 0}.star{font-size:2rem;background:transparent;color:#e9a3c1;transition:.2s}.star:hover{transform:scale(1.25);color:#d65d91}
+.secret{min-height:54px;text-align:center;color:#a34470;font:italic 1.2rem Georgia,serif;padding:10px}
+footer{text-align:center;padding:35px 16px 55px;color:#a0788f}.music{position:fixed;right:16px;bottom:16px;z-index:10;border-radius:99px;background:#fff;color:#a34470;border:1px solid #f3c6d9;padding:12px 16px;box-shadow:0 8px 25px #a94f7625}
+.float{position:fixed;bottom:-30px;pointer-events:none;z-index:0;animation:rise 6s linear forwards;opacity:.7}@keyframes rise{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.date-list{grid-template-columns:1fr}.hero{min-height:85vh}.quiz-options{grid-template-columns:1fr}.music{right:10px;bottom:10px}}
+</style>
+</head>
+<body>
+<button class="music" id="musicBtn" aria-label="Toggle dreamy music">♫ Play a little tune</button>
+<header class="hero">
+ <div class="glow g1"></div><div class="glow g2"></div>
+ <div style="position:relative;z-index:1">
+  <div class="pill">♡ a tiny universe, just for you ♡</div>
+  <div class="eyebrow" style="margin-top:30px">made with all my heart</div>
+  <h1>For my <span>Vava</span></h1>
+  <p>Even with miles between us, you make ordinary days feel a little more magical. I made you a small world to explore, Aima. 💗</p>
+  <a href="#surprise"><button class="btn">Open your surprise ✨</button></a>
+  <div style="margin-top:28px;color:#c17b9a">scroll slowly, there's love everywhere ↓</div>
+ </div>
+</header>
+
+<main class="wrap">
+<section id="surprise">
+ <div class="section-head"><div class="eyebrow">a little something for you</div><h2>One gift. A thousand feelings.</h2><p>Tap the box, Vava. I tucked a little note inside.</p></div>
+ <div class="panel" style="text-align:center">
+  <div class="gift" id="gift" role="button" tabindex="0" aria-label="Open gift box"><div class="lid"></div><div class="box"></div></div>
+  <button class="btn" id="openGift">Open my gift 🎀</button>
+  <div class="hidden-note" id="giftNote">My sweetest Vava,<br>if I could send you one thing through this screen, it would be a hug that lasts until we meet. Until then, here's a reminder: you are thought of, appreciated, and very, very special to me. ♡<br><br>— your favourite person (hopefully) 💌</div>
+ </div>
+</section>
+
+<section id="games">
+ <div class="section-head"><div class="eyebrow">play with me</div><h2>Little games, big smiles</h2><p>A tiny challenge for the cutest person on my screen.</p></div>
+ <div class="grid">
+  <div class="tile"><div class="emoji">💞</div><h3>Catch 5 hearts</h3><p>Tap five hearts to collect a pocketful of love.</p><div class="hearts-game" id="heartGame"></div><div class="result" id="heartScore">Hearts collected: 0 / 5</div><button class="btn secondary" id="resetHearts">Start again</button></div>
+  <div class="tile"><div class="emoji">🔮</div><h3>Today's love fortune</h3><p>Tap to reveal a tiny prediction for your day.</p><div class="secret" id="fortune">Your fortune is waiting…</div><button class="btn secondary" id="fortuneBtn">Reveal my fortune ✨</button></div>
+ </div>
+</section>
+
+<section id="quiz">
+ <div class="section-head"><div class="eyebrow">just for fun</div><h2>The Vava quiz</h2><p>No marks, no pressure. Just choose what feels right. ♡</p></div>
+ <div class="panel">
+  <div id="quizQuestion" style="font:1.35rem Georgia,serif;color:#9d416d">Our perfect first date would start with…</div>
+  <div class="quiz-options" id="quizOptions">
+   <button class="choice">☕ A cosy café and endless talking</button><button class="choice">🌅 A sunset walk, hand in hand</button><button class="choice">🎡 A silly adventure and lots of photos</button><button class="choice">🍿 A movie night with snacks</button>
+  </div>
+  <div class="result" id="quizResult" aria-live="polite">Pick one, Vava!</div>
+  <button class="btn secondary" id="nextQuestion" style="margin-top:12px">Next question →</button>
+ </div>
+</section>
+
+<section id="first-date">
+ <div class="section-head"><div class="eyebrow">one day, not just through a screen</div><h2>Our future first date</h2><p>Not a promise about the perfect day. Just a little dream I'm excited to make real, when we're both ready.</p></div>
+ <div class="date-list">
+  <div class="date-step"><div class="emoji">🌷</div><b>01 · The hello</b><p>A real smile, a shy wave, and that surreal moment of finally being in the same place.</p></div>
+  <div class="date-step"><div class="emoji">🍰</div><b>02 · The little things</b><p>Something tasty, silly stories, photos, and time that goes by far too quickly.</p></div>
+  <div class="date-step"><div class="emoji">🌇</div><b>03 · The memory</b><p>A sunset, one more walk, and a new favourite memory that belongs to us.</p></div>
+ </div>
+</section>
+
+<section id="secrets">
+ <div class="section-head"><div class="eyebrow">psst… secret messages</div><h2>Pick a star, Vava</h2><p>Each little star is hiding a message from me.</p></div>
+ <div class="panel">
+  <div class="stars"><button class="star" data-msg="You make my days brighter in ways you probably don't even notice.">✦</button><button class="star" data-msg="Distance is a lot of things, but it cannot make you less important to me.">✧</button><button class="star" data-msg="I hope you smile today. If not, consider this your little reminder that someone is cheering for you.">✦</button><button class="star" data-msg="One day we'll trade these screen-time hellos for a real one. Until then, here's a virtual hug.">✧</button><button class="star" data-msg="Aima, never forget how lovely you are — not just to me, but as your own person.">✦</button></div>
+  <div class="secret" id="starMessage" aria-live="polite">Choose a star to unlock a note ♡</div>
+ </div>
+</section>
+
+<section>
+ <div class="panel" style="text-align:center;background:linear-gradient(135deg,#fff,#fff0f6)">
+  <div style="font-size:2.2rem">💗</div><h2 style="font:500 2rem Georgia,serif;color:#9d416d">A little reminder</h2>
+  <p style="max-width:600px;margin:12px auto 22px;line-height:1.8;color:#805f73">You don't have to be perfect, reply instantly, or make every day magical. I just hope this page makes you feel a little loved. Take your time, enjoy the tiny surprises, and keep being you.</p>
+  <div style="font:italic 1.3rem Georgia,serif;color:#c05d8a">Until our first hello, Vava. ♡</div>
+ </div>
+</section>
+</main>
+<footer>made for Aima, with a little extra love ♡</footer>
+
+<script>
+const gift=document.getElementById('gift'), giftNote=document.getElementById('giftNote');
+function openGift(){gift.classList.toggle('open');giftNote.classList.toggle('show');document.getElementById('openGift').textContent=giftNote.classList.contains('show')?'Close my gift ♡':'Open my gift 🎀'}
+gift.addEventListener('click',openGift);gift.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}});document.getElementById('openGift').addEventListener('click',openGift);
+
+let caught=0;const heartGame=document.getElementById('heartGame');
+function drawHearts(){heartGame.innerHTML='';for(let i=0;i<5;i++){let b=document.createElement('button');b.className='heart';b.textContent=i<caught?'💖':'♡';b.setAttribute('aria-label','Catch a heart');b.disabled=i<caught;b.onclick=()=>{caught++;drawHearts();document.getElementById('heartScore').textContent=caught===5?'You collected all 5! Sending you a giant hug. 💗':`Hearts collected: ${caught} / 5`};heartGame.appendChild(b)}}
+document.getElementById('resetHearts').onclick=()=>{caught=0;document.getElementById('heartScore').textContent='Hearts collected: 0 / 5';drawHearts()};drawHearts();
+
+const fortunes=['A little unexpected happiness is looking for you. 🌷','Someone is smiling because you exist. (It might be me.) 💗','Today is a good day to be extra kind to yourself. ☁️','A lovely memory is waiting to be made. ✨','You deserve a day as soft and sweet as your favourite song. 🍓'];
+document.getElementById('fortuneBtn').onclick=()=>document.getElementById('fortune').textContent=fortunes[Math.floor(Math.random()*fortunes.length)];
+
+const questions=[
+ ['Our perfect first date would start with…',['☕ A cosy café and endless talking','🌅 A sunset walk, hand in hand','🎡 A silly adventure and lots of photos','🍿 A movie night with snacks']],
+ ['Pick a tiny souvenir from our first meet…',['📸 A photobooth strip','🌼 A little flower','🎟️ The ticket from our day','🧸 A silly tiny plushie']],
+ ['When one of us has a tough day, the best thing is…',['🫂 A reassuring voice call','😂 Sending ridiculous memes','💌 A thoughtful little message','🎧 Sharing songs and listening together']]
+];let qi=0;
+function renderQuiz(){document.getElementById('quizQuestion').textContent=questions[qi][0];let box=document.getElementById('quizOptions');box.innerHTML='';questions[qi][1].forEach(v=>{let b=document.createElement('button');b.className='choice';b.textContent=v;b.onclick=()=>{box.querySelectorAll('button').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');document.getElementById('quizResult').textContent='A lovely choice. I hope we get to make that memory together. ♡'};box.appendChild(b)});document.getElementById('quizResult').textContent='Pick one, Vava!'}
+document.getElementById('nextQuestion').onclick=()=>{qi=(qi+1)%questions.length;renderQuiz()};
+
+document.querySelectorAll('.star').forEach(s=>s.onclick=()=>document.getElementById('starMessage').textContent=s.dataset.msg);
+
+function floatHeart(){const el=document.createElement('div');el.className='float';el.textContent=['♡','✦','💗','✨'][Math.floor(Math.random()*4)];el.style.left=Math.random()*100+'vw';el.style.fontSize=(14+Math.random()*20)+'px';el.style.animationDuration=(5+Math.random()*4)+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),9500)}setInterval(floatHeart,1400);
+
+// Original, synthesized soft chime melody; no external music or copyrighted recording.
+let audioCtx=null, musicTimer=null, musicOn=false, noteIndex=0;
+const notes=[523.25,659.25,783.99,659.25,587.33,698.46,783.99,698.46];
+function playNote(){if(!audioCtx||!musicOn)return;let osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type='sine';osc.frequency.value=notes[noteIndex++%notes.length];gain.gain.setValueAtTime(.0001,audioCtx.currentTime);gain.gain.exponentialRampToValueAtTime(.045,audioCtx.currentTime+.04);gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.48);osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+.5)}
+document.getElementById('musicBtn').onclick=async()=>{if(!audioCtx)audioCtx=new(window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==='suspended')await audioCtx.resume();musicOn=!musicOn;let btn=document.getElementById('musicBtn');if(musicOn){playNote();musicTimer=setInterval(playNote,520);btn.textContent='♫ Pause the tune'}else{clearInterval(musicTimer);btn.textContent='♫ Play a little tune'}};
+</script>
+</body>
+</html>
